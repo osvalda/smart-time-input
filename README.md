@@ -4,6 +4,7 @@
 [![Node.js CI](https://github.com/osvalda/smart-time-input/actions/workflows/node.js.yml/badge.svg)](https://github.com/osvalda/smart-time-input/actions/workflows/node.js.yml)
 ![Endpoint Badge](https://img.shields.io/endpoint?url=https%3A%2F%2Fgist.githubusercontent.com%2Fosvalda%2F334525743d4f008bb0028808bfc44798%2Fraw%2Fsmart-time-input-main-junit-tests.json)
 ![Endpoint Badge](https://img.shields.io/endpoint?url=https%3A%2F%2Fgist.githubusercontent.com%2Fosvalda%2F334525743d4f008bb0028808bfc44798%2Fraw%2Fsmart-time-input-main-lcov-coverage.json)
+[![DeepSource](https://app.deepsource.com/gh/osvalda/smart-time-input.svg/?label=active+issues&show_trend=false&token=ZbzThHAHAf9st8ZtUks5GdEk)](https://app.deepsource.com/gh/osvalda/smart-time-input/)
 
 ## Smart Time Input React Component
 
